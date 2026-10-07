@@ -487,6 +487,10 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
   background-color: var(--home-icon-4) !important;
 }
 
+.home-polished .publications .abbr abbr.venue-emnlp {
+  background-color: #78396f !important;
+}
+
 .home-polished .publications .title {
   font-size: 1rem;
   line-height: 1.24;
@@ -513,12 +517,12 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
   line-height: 1.25;
 }
 
-.home-polished .publication-entry.has-poster {
+.publications .publication-entry.has-poster {
   min-height: 6.85rem;
   padding-right: 12.25rem;
 }
 
-.home-polished .publication-poster {
+.publications .publication-poster {
   --poster-shadow-color: rgba(127, 23, 38, 0.12);
   position: absolute;
   top: 0.1rem;
@@ -544,7 +548,7 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
   --poster-shadow-color: rgba(190, 18, 60, 0.14);
 }
 
-.home-polished .publication-poster img {
+.publications .publication-poster img {
   display: block;
   width: auto !important;
   height: auto !important;
@@ -630,7 +634,7 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
     height: 3.45rem;
   }
 
-  .home-polished .publication-poster {
+  .publications .publication-poster {
     position: static;
     width: 100%;
     max-width: 12rem;
@@ -639,12 +643,12 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
     justify-content: flex-start;
   }
 
-  .home-polished .publication-poster img {
+  .publications .publication-poster img {
     max-width: 12rem !important;
     max-height: 8rem !important;
   }
 
-  .home-polished .publication-entry.has-poster {
+  .publications .publication-entry.has-poster {
     min-height: auto;
     padding-right: 15px;
   }

@@ -19,3 +19,7 @@
 "ICML":
   url: https://icml.cc/
   color: "#be123c"
+
+"EMNLP":
+  url: https://2026.emnlp.org/
+  color: "#78396f"
