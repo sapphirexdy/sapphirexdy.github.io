@@ -5,5 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I was selected for China's Top-notch Students Training Program 2.0 in basic disciplines.
-
+I was selected for China's **Top-notch Students Training Program 2.0** in basic disciplines.

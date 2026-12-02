@@ -8,4 +8,4 @@ images:
     alt: Group photo at Huawei's Zijin Summit Young Scholars Paper Sharing Seminar
 ---
 
-I attended Huawei's "Zijin Summit" Young Scholars Paper Sharing Seminar and shared our optimal transport work, [SEINT](https://openreview.net/forum?id=oyxExc7TEl).
+I attended Huawei's **"Zijin Summit" Young Scholars Paper Sharing Seminar** and shared our optimal transport work, [SEINT](https://openreview.net/forum?id=oyxExc7TEl).
