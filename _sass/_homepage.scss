@@ -532,7 +532,7 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
   padding-top: 0.15rem;
 }
 
-.home-polished .publications .publication-row {
+.publications .publication-row {
   position: relative;
   align-items: flex-start;
   margin-right: 0;
@@ -707,18 +707,20 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
     width: 100%;
     max-width: 12rem;
     height: auto;
+    max-height: none;
+    margin-inline-start: auto;
     padding-top: 0.65rem;
-    justify-content: flex-start;
   }
 
   .publications .publication-poster img {
-    max-width: 12rem !important;
+    max-width: 100% !important;
     max-height: 8rem !important;
+    filter: drop-shadow(0 1px 2px var(--poster-shadow-color));
   }
 
   .publications .publication-entry.has-poster {
     min-height: auto;
-    padding-right: 15px;
+    padding-right: 0;
   }
 
   .news-meta {
