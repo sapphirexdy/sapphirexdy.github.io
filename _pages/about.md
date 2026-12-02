@@ -22,9 +22,9 @@ internship:
   employer: Alibaba Group
   employer_url: https://www.alibabagroup.com/en-US/
   logo: /assets/img/alibaba-group.png
-  team: Amap
+  team: AMAP Team
   team_url: https://www.amap.com/
-  role: Intern, Machine Learning Group
+  role: Intern, Machine Learning R&D Department
   period: Present
 
 review_service:
