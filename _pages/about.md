@@ -24,7 +24,7 @@ internship:
   logo: /assets/img/alibaba-group.png
   team: AMAP Team
   team_url: https://www.amap.com/
-  role: Algorithm Research Intern, Machine Learning R&D Department
+  role: Algorithm Research Intern, Machine Learning Group
   period: Oct 15, 2026 – Present
 
 review_service:

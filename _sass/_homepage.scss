@@ -708,7 +708,7 @@ html[data-theme="dark"] .home-tags span:nth-of-type(4) {
     max-width: 12rem;
     height: auto;
     max-height: none;
-    margin-inline-start: auto;
+    justify-content: flex-start;
     padding-top: 0.65rem;
   }
 
