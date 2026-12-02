@@ -23,3 +23,7 @@
 "EMNLP":
   url: https://2026.emnlp.org/
   color: "#78396f"
+
+"AAAI":
+  url: https://aaai.org/conference/aaai/
+  color: "#884524"
