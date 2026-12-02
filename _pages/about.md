@@ -29,50 +29,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome to my page! I am Dunyao Xue, a PhD student in Statistics at the [Institute of Statistics and Big Data](http://isbd.ruc.edu.cn/), Renmin University of China, advised by [Dr. Cheng Meng](https://cheng-bdal.github.io/) and [Dr. Wenlin Dai](https://sites.google.com/view/wenlindai/).
+I am a PhD student in Statistics (Data Science and Artificial Intelligence track) at the [Institute of Statistics and Big Data](http://isbd.ruc.edu.cn/), Renmin University of China. My advisors are [Cheng Meng](https://cheng-bdal.github.io/) and [Wenlin Dai](https://sites.google.com/view/wenlindai/). I earned my BSc in Mathematics at [Cuiying Honors School](https://cycollege.lzu.edu.cn/), Lanzhou University.
 
-Prior to this, I received a BSc degree in Mathematics from the [Cuiying Honors School](https://cycollege.lzu.edu.cn/), Lanzhou University.
+My research connects statistical learning with large language model design. I study how to preserve information when compressing data, and how ensemble learning and optimal transport can improve expert routing during training and token selection during inference.
 
-My research interests include data compression, optimal transport, ensemble learning, and large language model architectures. I am especially interested in applying statistical and machine learning methods to large language models (LLMs), with the goal of improving the performance or efficiency of model training and inference.
-
-<div class="home-tags" aria-label="Research keywords">
-  <span>data compression</span>
-  <span>optimal transport</span>
-  <span>Mixture-of-Experts</span>
-  <span>LLM decoding</span>
+<div class="home-tags" aria-label="Research interests">
+  <span>Data compression</span>
+  <span>Optimal transport</span>
+  <span>LLM architectures</span>
+  <span>Efficient LLM reasoning</span>
 </div>
 
-<div class="home-highlights" aria-label="Homepage highlights">
-  <section>
-    <p class="home-card-label">recent papers</p>
-    <h3>First/co-first author: ICML / ICLR / JCGS</h3>
-    <p>Recent work includes MP-MoE at ICML, SEINT at ICLR, and core-elements subsampling for ALS at JCGS.</p>
-  </section>
-  <section>
-    <p class="home-card-label">currently</p>
-    <h3>Statistics PhD, Data Science and Artificial Intelligence track</h3>
-    <p>Working with Cheng Meng and Wenlin Dai at the Institute of Statistics and Big Data.</p>
-  </section>
-  <section>
-    <p class="home-card-label">also interested in</p>
-    <h3>dataset distillation, generative models, and model compression</h3>
-    <p>Committed to bringing statistical learning methods into frontier large language models.</p>
-  </section>
-</div>
-
-<div class="home-research-map" aria-label="Research map">
-  <div>
-    <strong>Statistical compression</strong>
-    <span>core elements, dataset distillation, compact statistical learning</span>
-  </div>
-  <div>
-    <strong>Transport geometry</strong>
-    <span>invariant metrics, cross-space comparison, structured distributions</span>
-  </div>
-  <div>
-    <strong>Efficient LLMs</strong>
-    <span>MoE routing, ensemble pruning, geometry-aware decoding</span>
-  </div>
-</div>
-
-If you are interested in my research, feel free to drop me an email.
+I am also interested in dataset distillation, multimodal models, and reinforcement learning for agents.

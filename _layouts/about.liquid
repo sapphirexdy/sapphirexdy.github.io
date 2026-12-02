@@ -3,7 +3,7 @@ layout: default
 ---
 <div class="post home-polished">
   <header class="post-header home-header">
-    <p class="home-eyebrow">Statistics PhD | Renmin University of China</p>
+    <p class="home-eyebrow">Renmin University of China</p>
     <h1 class="post-title">
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
@@ -11,44 +11,41 @@ layout: default
       {% else %}
         {{ site.title }}
       {% endif %}
+      <span class="home-name-zh" lang="zh-CN">薛敦耀</span>
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
   <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
+    <div class="home-overview">
+      <div class="home-content">{{ content }}</div>
+      {% if page.profile %}
+        <aside class="profile" aria-label="Portrait and contact information">
+          {% if page.profile.image %}
+            {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
+            {% if page.profile.image_circular %}
+              {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+            {% endif %}
+            {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 95vw{% endcapture %}
+            {% include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Dunyao Xue" cache_bust=true %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
-    {% endif %}
-
-    <div class="clearfix home-content">{{ content }}</div>
+          {% if page.profile.more_info %}
+            <div class="more-info">{{ page.profile.more_info }}</div>
+          {% endif %}
+        </aside>
+      {% endif %}
+      {% include home_highlights.liquid %}
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <section class="home-section">
         <div class="home-section-heading">
           <h2>
-            <a href="{{ '/news/' | relative_url }}">news</a>
+            <a href="{{ '/news/' | relative_url }}">News</a>
           </h2>
-          <a class="home-section-more" href="{{ '/news/' | relative_url }}">more updates</a>
+          <a class="home-section-more" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
         </div>
         {% include news.liquid limit=true %}
       </section>
@@ -71,9 +68,9 @@ layout: default
       <section class="home-section">
         <div class="home-section-heading">
           <h2>
-            <a href="{{ '/publications/' | relative_url }}">selected publications</a>
+            <a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
           </h2>
-          <a class="home-section-more" href="{{ '/publications/' | relative_url }}">full list</a>
+          <a class="home-section-more" href="{{ '/publications/' | relative_url }}">Full list &rarr;</a>
         </div>
         {% include selected_papers.liquid %}
       </section>
