@@ -48,7 +48,7 @@ I am a PhD student in Statistics (Data Science and Artificial Intelligence track
 
 ## Research interests
 
-I began my research with a systematic study of statistical subsampling algorithms and optimal transport theory. I now draw on both to improve the performance of large language models, particularly in training and decoding.
+I began my research with a systematic study of statistical subsampling algorithms and optimal transport theory. I now apply these ideas to improve the performance of large language models, with a focus on training, architecture, and reasoning.
 
 <div class="home-tags" aria-label="Research interests">
   <span>Data compression</span>
@@ -57,4 +57,4 @@ I began my research with a systematic study of statistical subsampling algorithm
   <span>Efficient LLM reasoning</span>
 </div>
 
-I am also interested in dataset distillation, multimodal models, and reinforcement learning for agents.
+I am also interested in dataset distillation, multimodal models, and Agentic RL.
