@@ -2,23 +2,38 @@
 layout: default
 ---
 <div class="post home-polished">
-  <header class="post-header home-header">
-    <p class="home-eyebrow">Renmin University of China</p>
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-      <span class="home-name-zh" lang="zh-CN">薛敦耀</span>
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
-
   <article>
     <div class="home-overview">
-      <div class="home-content">{{ content }}</div>
+      <div class="home-content">
+        <header class="post-header home-header">
+          <p class="home-eyebrow">Renmin University of China</p>
+          <h1 class="post-title">
+            {% if site.title == 'blank' %}
+              <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+              {{ site.last_name }}
+            {% else %}
+              {{ site.title }}
+            {% endif %}
+            <span class="home-name-zh" lang="zh-CN">薛敦耀</span>
+          </h1>
+          <p class="desc">{{ page.subtitle }}</p>
+        </header>
+        {{ content }}
+        <nav class="home-section-nav" aria-label="On this page">
+          {% if page.announcements.enabled -%}
+            <a href="#news">News</a>
+          {%- endif %}
+          {% if page.selected_papers -%}
+            <a href="#selected-publications">Publications</a>
+          {%- endif %}
+          {% if page.internship -%}
+            <a href="#internship">Internship</a>
+          {%- endif %}
+          {% if page.review_service -%}
+            <a href="#academic-service">Academic service</a>
+          {%- endif %}
+        </nav>
+      </div>
       {% if page.profile %}
         <aside class="profile" aria-label="Portrait and contact information">
           {% if page.profile.image %}
@@ -35,14 +50,13 @@ layout: default
           {% endif %}
         </aside>
       {% endif %}
-      {% include home_highlights.liquid %}
     </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <section class="home-section">
         <div class="home-section-heading">
-          <h2>
+          <h2 id="news">
             <a href="{{ '/news/' | relative_url }}">News</a>
           </h2>
           <a class="home-section-more" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
@@ -67,12 +81,47 @@ layout: default
     {% if page.selected_papers %}
       <section class="home-section">
         <div class="home-section-heading">
-          <h2>
+          <h2 id="selected-publications">
             <a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
           </h2>
           <a class="home-section-more" href="{{ '/publications/' | relative_url }}">Full list &rarr;</a>
         </div>
         {% include selected_papers.liquid %}
+      </section>
+    {% endif %}
+
+    {% if page.internship %}
+      <section class="home-section" aria-labelledby="internship">
+        <div class="home-section-heading"><h2 id="internship">Internship</h2></div>
+        <div class="home-experience-row">
+          <a class="home-employer" href="{{ page.internship.employer_url }}">
+            <img src="{{ page.internship.logo | relative_url }}" width="2072" height="266" alt="{{ page.internship.employer }}">
+          </a>
+          <div>
+            <h3>
+              <a href="{{ page.internship.team_url }}">{{ page.internship.team }}</a>
+            </h3>
+            <p>{{ page.internship.role }}</p>
+          </div>
+          <span class="home-experience-period">{{ page.internship.period }}</span>
+        </div>
+      </section>
+    {% endif %}
+
+    {% if page.review_service %}
+      <section class="home-section" aria-labelledby="academic-service">
+        <div class="home-section-heading"><h2 id="academic-service">Academic Service</h2></div>
+        <div class="home-review-row">
+          <h3>Conference reviewer</h3>
+          <dl>
+            {% for group in page.review_service %}
+              <div>
+                <dt>{{ group.year }}</dt>
+                <dd>{{ group.venues | join: ', ' }}</dd>
+              </div>
+            {% endfor %}
+          </dl>
+        </div>
       </section>
     {% endif %}
 

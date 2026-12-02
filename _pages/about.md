@@ -18,6 +18,21 @@ profile:
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
+internship:
+  employer: Alibaba Group
+  employer_url: https://www.alibabagroup.com/en-US/
+  logo: /assets/img/alibaba-group.png
+  team: Amap
+  team_url: https://www.amap.com/
+  role: Intern, Machine Learning Group
+  period: Present
+
+review_service:
+  - year: 2027
+    venues: [ICLR, AAAI]
+  - year: 2026
+    venues: [ICML]
+
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
@@ -31,7 +46,9 @@ latest_posts:
 
 I am a PhD student in Statistics (Data Science and Artificial Intelligence track) at the [Institute of Statistics and Big Data](http://isbd.ruc.edu.cn/), Renmin University of China. My advisors are [Cheng Meng](https://cheng-bdal.github.io/) and [Wenlin Dai](https://sites.google.com/view/wenlindai/). I earned my BSc in Mathematics at [Cuiying Honors School](https://cycollege.lzu.edu.cn/), Lanzhou University.
 
-My research connects statistical learning with large language model design. I study how to preserve information when compressing data, and how ensemble learning and optimal transport can improve expert routing during training and token selection during inference.
+## Research interests
+
+I began my research with a systematic study of statistical subsampling algorithms and optimal transport theory. I now draw on both to improve the performance of large language models, particularly in training and decoding.
 
 <div class="home-tags" aria-label="Research interests">
   <span>Data compression</span>
