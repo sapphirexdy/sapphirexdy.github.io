@@ -87,16 +87,6 @@ html[data-theme="dark"] .home-polished {
   color: var(--home-accent-strong);
 }
 
-.home-section-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.15rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--global-divider-color);
-  font-size: 0.84rem;
-  font-weight: 600;
-}
-
 .home-overview .profile {
   grid-area: portrait;
   width: 100%;

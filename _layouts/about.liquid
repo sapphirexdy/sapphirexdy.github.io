@@ -18,20 +18,6 @@ layout: default
           <p class="desc">{{ page.subtitle }}</p>
         </header>
         {{ content }}
-        <nav class="home-section-nav" aria-label="On this page">
-          {% if page.announcements.enabled -%}
-            <a href="#news">News</a>
-          {%- endif %}
-          {% if page.selected_papers -%}
-            <a href="#selected-publications">Publications</a>
-          {%- endif %}
-          {% if page.internship -%}
-            <a href="#internship">Internship</a>
-          {%- endif %}
-          {% if page.review_service -%}
-            <a href="#academic-service">Academic service</a>
-          {%- endif %}
-        </nav>
       </div>
       {% if page.profile %}
         <aside class="profile" aria-label="Portrait and contact information">
