@@ -421,7 +421,7 @@ ninja.data = [{
           title: 'Our paper Beyond Truncation: Rethinking LLM Decoding as Ensemble Pruning was accepted by...',
           description: "",
           section: "News",},{id: "news-our-paper-rethinking-llm-decoding-from-a-token-mass-competition-perspective-via-source-capacitated-optimal-transport-was-selected-for-oral-presentation-at-aaai-2027",
-          title: 'Our paper “Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated...',
+          title: 'Our paper Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated...',
           description: "",
           section: "News",},{id: "news-our-paper-geometry-aware-graph-coarsening-via-ollivier-ricci-curvature-was-accepted-by-iclr-2027",
           title: 'Our paper Geometry-Aware Graph Coarsening via Ollivier-Ricci Curvature was accepted by ICLR 2027....',
