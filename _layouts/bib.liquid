@@ -24,7 +24,7 @@
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
-        {%- assign venue_label = entry.abbr | append: ' ' | append: entry.year | strip -%}
+        {%- assign venue_label = entry.abbr | append: ' ' | append: entry.year | append: ' ' | append: entry.presentation | strip -%}
         {%- if site.data.venues[entry.abbr] -%}
           {% assign venue_style = null %}
           {% if site.data.venues[entry.abbr].color != blank %}
@@ -209,12 +209,12 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
-    {% assign coverage = site.data.synced[entry.key] %}
+    {% assign coverage = site.data.wechat[entry.key] %}
     <div class="periodical publication-note">
       {{ entry.note | strip }}
       {% if coverage %}
-        <a class="publication-coverage" href="{{ coverage.url | escape }}" aria-label="Synced coverage of {{ entry.title | escape }}">
-          <span>Synced</span>
+        <a class="publication-coverage" href="{{ coverage.url | escape }}" aria-label="WeChat article on {{ entry.title | escape }}">
+          <span>WeChat</span>
           {% if coverage.reads %}<span class="coverage-reads">{{ coverage.reads }} reads</span>{% endif %}
         </a>
       {% endif %}
