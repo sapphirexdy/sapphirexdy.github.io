@@ -213,8 +213,8 @@
     <div class="periodical publication-note">
       {{ entry.note | strip }}
       {% if coverage %}
-        <a class="publication-coverage" href="{{ coverage.url | escape }}" aria-label="WeChat article on {{ entry.title | escape }}">
-          <span>WeChat</span>
+        <a class="publication-coverage" href="{{ coverage.url | escape }}" aria-label="Media Coverage of {{ entry.title | escape }}">
+          <span>Media Coverage</span>
           {% if coverage.reads %}<span class="coverage-reads">{{ coverage.reads }} reads</span>{% endif %}
         </a>
       {% endif %}
