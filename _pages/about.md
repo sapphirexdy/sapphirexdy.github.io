@@ -29,7 +29,7 @@ internship:
 
 review_service:
   - year: 2027
-    venues: [ICLR, AAAI]
+    venues: [ICLR, AAAI, CVPR]
   - year: 2026
     venues: [ICML]
 

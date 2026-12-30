@@ -100,6 +100,32 @@
         }
       }
 
+      .publication-note {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        column-gap: 0.9rem;
+      }
+
+      .publication-coverage {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 0.4rem;
+        color: var(--home-accent, #9f1d2f);
+        font-size: 0.85rem;
+        font-weight: 600;
+
+        html[data-theme="dark"] & {
+          color: var(--home-accent, #fb7185);
+        }
+
+        .coverage-reads {
+          color: var(--global-text-color);
+          font-weight: 400;
+          opacity: 0.68;
+        }
+      }
+
       .links {
         a.btn {
           color: var(--global-text-color);

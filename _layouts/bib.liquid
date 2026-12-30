@@ -209,8 +209,15 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
-    <div class="periodical">
+    {% assign coverage = site.data.synced[entry.key] %}
+    <div class="periodical publication-note">
       {{ entry.note | strip }}
+      {% if coverage %}
+        <a class="publication-coverage" href="{{ coverage.url | escape }}" aria-label="Synced coverage of {{ entry.title | escape }}">
+          <span lang="zh-CN">机器之心</span>
+          {% if coverage.reads %}<span class="coverage-reads">{{ coverage.reads }} reads</span>{% endif %}
+        </a>
+      {% endif %}
     </div>
 
     <!-- Links/Buttons -->
